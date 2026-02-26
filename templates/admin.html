@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body style="background:black;color:#00ffff;font-family:Arial;">
+
+<h2>Panel Admin</h2>
+
+<form action="/add" method="POST">
+    <input type="text" name="clave" placeholder="Agregar licencia">
+    <button type="submit">Agregar</button>
+</form>
+
+<h3>Stock actual:</h3>
+<ul>
+    {% for licencia in licencias %}
+        <li>{{ licencia[1] }}</li>
+    {% endfor %}
+</ul>
+
+<br>
+<a href="/logout">Cerrar sesión</a>
+
+</body>
+</html>

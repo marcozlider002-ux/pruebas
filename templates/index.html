@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YENSX GENERADOR</title>
+</head>
+<body style="background:black;color:#00ffff;text-align:center;font-family:Arial;">
+
+<h1>⚡ YENSX MOD GENERATOR ⚡</h1>
+
+<form method="POST">
+    <button type="submit">⚡ GENERAR ⚡</button>
+</form>
+
+{% if licencia %}
+    <div style="margin-top:30px;">
+        <h2>{{ licencia }}</h2>
+        <button onclick="copiar()">Copiar</button>
+    </div>
+{% endif %}
+
+{% if mensaje %}
+    <h2 style="color:red;">{{ mensaje }}</h2>
+{% endif %}
+
+<script>
+function copiar() {
+    navigator.clipboard.writeText("{{ licencia }}");
+    alert("Copiada 🔥");
+}
+</script>
+
+</body>
+</html>
